@@ -45,6 +45,8 @@ The models learn patterns from the descriptions and use those patterns to predic
 
 The project uses a CSV dataset named `wine-reviews.csv`.
 
+Get File: https://drive.google.com/file/d/1fakbbdmqXLY8cyQdbd2kbHDQaN_XzCQb/view?usp=drive_link
+
 The dataset contains information about different wines, including their written reviews, ratings, prices and origins.
 
 ### Selected dataset columns
